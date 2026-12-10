@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#A30912">
+    <link rel="icon" href="logo-dpmptsp.webp">
+    <title>Pelatihan SMM SNI / ISO 9001:2026 | DPMPTSP Kota Semarang</title>
+    <!-- Memuat Tailwind CSS untuk styling responsif -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Memuat Google Fonts: Montserrat & Plus Jakarta Sans sesuai tipografi bersih pada backdrop -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Memuat Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                    },
+                    colors: {
+                        smmRed: '#A30912',       /* Biru utama teks & kotak tema SDI */
+                        smmRedDark: '#68050B',   /* Biru tua untuk gradasi & kontras */
+                        smmRose: '#F1A3A7',        /* Biru muda pita diagonal */
+                        smmRoseLight: '#FBE0E1',   /* Biru langit lembut latar kanan */
+                        smmGold: '#E9B949',     /* Kuning cerah khas aksen atas & garis pemisah */
+                        smmAmber: '#D5A031',       /* Kuning keemasan untuk hover & aksen */
+                        bgCanvas: '#FCF7F6',      /* Putih kebiruan terang bersih */
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Efek tipografi judul utama biru cerah dengan bayangan halus sesuai backdrop */
+        .title-smm-shadow {
+            text-shadow: 0 2px 10px rgba(163, 9, 18, 0.10);
+        }
+        /* Pola titik-titik (dot matrix) khas pojok kanan atas & kiri bawah backdrop */
+        .dot-pattern-red {
+            background-image: radial-gradient(#C7656B 2.5px, transparent 2.5px);
+            background-size: 16px 16px;
+        }
+        .dot-pattern-soft {
+            background-image: radial-gradient(#DDA0A3 2.5px, transparent 2.5px);
+            background-size: 16px 16px;
+        }
+    </style>
+</head>
+<body class="bg-bgCanvas text-slate-900 min-h-screen flex flex-col justify-between font-sans antialiased relative overflow-x-hidden selection:bg-smmRed selection:text-white">
+
+    <!-- Latar Belakang Dekoratif Mengadaptasi Desain Backdrop Forum Satu Data Indonesia -->
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden bg-gradient-to-br from-white via-[#FFF9F8] to-[#F8E3E4]">
+        
+        <!-- Pita Geometris Kuning & Biru di Kiri Atas -->
+        <svg class="absolute top-0 left-0 w-[300px] sm:w-[460px] lg:w-[620px] h-auto" viewBox="0 0 600 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Pita Kuning Besar -->
+            <path d="M-20 0H460L425 46H70L35 92C25 104 12 104 18 90L55 46H-20V0Z" fill="#E9B949"/>
+            <!-- Aksen Biru di Ujung Kiri -->
+            <path d="M-20 0H48L10 56H-20V0Z" fill="#A30912"/>
+        </svg>
+
+        <!-- Jajar Genjang Kuning Mengambang di Tengah Atas (Khas Backdrop) -->
+        <div class="hidden md:block absolute top-6 left-[44%] w-36 h-11 bg-smmGold -skew-x-[32deg] rounded-lg shadow-sm opacity-95"></div>
+
+        <!-- Pita Diagonal Biru Muda di Sisi Kanan -->
+        <div class="absolute inset-y-0 right-0 w-1/2 lg:w-[43%] overflow-hidden opacity-60">
+            <div class="w-40 sm:w-56 h-[150%] bg-gradient-to-b from-smmRoseLight/80 to-smmRose/30 -skew-x-[28deg] translate-x-12 -translate-y-16"></div>
+            <div class="w-24 sm:w-32 h-[150%] bg-smmRose/25 -skew-x-[28deg] translate-x-64 -translate-y-full"></div>
+        </div>
+
+        <!-- Ornamen Dot Matrix Kanan Atas -->
+        <div class="hidden sm:block absolute top-6 right-6 w-32 h-16 dot-pattern-red opacity-85" aria-hidden="true"></div>
+
+        <!-- Ornamen Dot Matrix Kiri Bawah -->
+        <div class="hidden sm:block absolute bottom-16 left-6 w-32 h-16 dot-pattern-soft opacity-80" aria-hidden="true"></div>
+    </div>
+
+    <!-- Container Utama: 1 Kolom di HP, 2 Kolom Sejajar di Desktop -->
+    <div class="relative z-10 w-full max-w-md lg:max-w-7xl mx-auto px-5 sm:px-8 pt-12 sm:pt-14 lg:py-12 pb-10 flex-1 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8 lg:gap-16">
+        
+        <!-- Kolom Kiri (Header Logo, Judul Utama Forum SDI, Kotak Tema, & Tanggal) -->
+        <div class="relative z-10 w-full lg:w-[57%] flex flex-col items-center lg:items-start text-center lg:text-left">
+            
+            <!-- Header Logo Instansi (Pemkot Semarang & Diskominfo) -->
+            <header class="inline-flex items-center gap-4 bg-white px-4 py-3 rounded-2xl shadow-sm border border-red-100 mb-6 lg:mb-7 text-left">
+<img src="logo-dpmptsp.webp" alt="Logo DPMPTSP Kota Semarang" class="h-12 sm:h-20 w-auto object-contain shrink-0">
+<div class="border-l border-red-100 pl-4 text-smmRed"><p class="text-[10px] sm:text-xs font-bold tracking-wide">PEMERINTAH KOTA SEMARANG</p><p class="text-[10px] sm:text-xs font-extrabold leading-snug mt-1">DINAS PENANAMAN MODAL DAN<br>PELAYANAN TERPADU SATU PINTU</p></div>
+</header>
+
+            <!-- Judul Utama Acara (Persis seperti hierarki teks pada backdrop) -->
+            <section class="w-full">
+                <h1 class="font-black text-smmRed uppercase tracking-tight leading-[1.12] title-smm-shadow">
+<span class="block text-lg sm:text-xl lg:text-[23px]">Pelatihan Pemahaman (Awareness) dan Perancangan</span>
+<span class="block text-3xl sm:text-4xl lg:text-[43px] mt-2">Sistem Manajemen Mutu (SMM)</span>
+<span class="block text-2xl sm:text-3xl lg:text-[35px] mt-2">SNI / ISO 9001:2026</span>
+</h1>
+
+                <!-- Garis Pemisah Horizontal Kuning dengan 3 Jajar Genjang (Biru - Kuning - Biru) di Tengah -->
+                <div class="my-4 lg:my-5 flex items-center justify-center lg:justify-start gap-2.5 w-full max-w-xl mx-auto lg:mx-0">
+                    <div class="h-1 flex-1 bg-smmGold rounded-full"></div>
+                    <div class="flex items-center gap-1.5 shrink-0 px-1">
+                        <span class="w-2.5 h-3.5 bg-smmRed -skew-x-[25deg] rounded-[2px]"></span>
+                        <span class="w-2.5 h-3.5 bg-smmGold -skew-x-[25deg] rounded-[2px]"></span>
+                        <span class="w-2.5 h-3.5 bg-smmRed -skew-x-[25deg] rounded-[2px]"></span>
+                    </div>
+                    <div class="h-1 flex-1 bg-smmGold rounded-full"></div>
+                </div>
+
+                <!-- Kotak Tema Biru Solid dengan Sudut Membulat (Sesuai Backdrop) -->
+                <div class="bg-smmRed text-white rounded-3xl px-5 py-4 sm:px-7 sm:py-5 shadow-md border-b-4 border-smmRedDark max-w-xl mx-auto lg:mx-0">
+                    <p class="text-xs sm:text-sm lg:text-[15px] font-semibold leading-relaxed text-center text-white/95">
+                        Membangun Budaya Mutu dan Perilaku Etis dalam Pelayanan Perizinan dan Penanaman Modal Menuju Sertifikasi Tahun 2027
+                    </p>
+                </div>
+
+                <!-- Tanggal Pelaksanaan dengan Ikon Kalender & Garis Vertikal (Sesuai Backdrop) -->
+                <div class="mt-5 lg:mt-6 flex items-center justify-center lg:justify-start gap-3.5 text-smmRed">
+                    <div class="w-10 h-10 rounded-xl bg-white shadow-sm border border-red-100 flex items-center justify-center text-smmRed shrink-0">
+                        <i data-lucide="calendar-days" class="w-5 h-5 stroke-[2.2]"></i>
+                    </div>
+                    <div class="h-7 w-[2.5px] bg-smmRed rounded-full"></div>
+                    <span class="text-base sm:text-lg lg:text-xl font-extrabold tracking-tight">
+                        Semarang, 11 Desember 2026
+                    </span>
+                </div>
+            </section>
+        </div>
+
+        <!-- Kolom Kanan (Kartu Kontainer Utama Menu Tautan & Dokumentasi) -->
+        <main class="relative z-20 w-full lg:w-[43%] bg-gradient-to-b from-smmRed to-smmRedDark rounded-[30px] p-5 sm:p-6 lg:p-7 shadow-2xl border-t-4 border-smmGold">
+            <div class="flex items-center justify-between text-white text-xs font-extrabold uppercase tracking-wider mb-4 px-1">
+                <span class="flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-smmGold animate-pulse"></span>
+                    Portal Layanan & Dokumen
+                </span>
+                <span class="h-1.5 w-8 bg-smmGold rounded-full"></span>
+            </div>
+
+            <div class="space-y-3 sm:space-y-3.5">
+                
+                <!-- Tombol 1: SURAT UNDANGAN -->
+                <button type="button" onclick="openResource('undangan')" class="group flex items-center justify-between w-full py-3.5 px-4 sm:px-5 bg-white hover:bg-red-50 active:scale-[0.98] text-smmRed font-extrabold text-sm sm:text-base tracking-wide rounded-2xl shadow-sm transition-all duration-150 text-left">
+                    <span class="flex items-center gap-3">
+                        <span class="w-9 h-9 rounded-xl bg-red-100/80 text-smmRed flex items-center justify-center group-hover:bg-smmRed group-hover:text-white transition-colors shrink-0">
+                            <i data-lucide="mail-open" class="w-4 h-4"></i>
+                        </span>
+                        <span>SURAT UNDANGAN</span>
+                    </span>
+                    <i data-lucide="chevron-right" class="w-4 h-4 text-smmRed/60 group-hover:translate-x-0.5 transition-transform shrink-0"></i>
+                </button>
+
+                <!-- Tombol 2: DAFTAR HADIR -->
+                <button type="button" onclick="openResource('hadir')" class="group flex items-center justify-between w-full py-3.5 px-4 sm:px-5 bg-white hover:bg-red-50 active:scale-[0.98] text-smmRed font-extrabold text-sm sm:text-base tracking-wide rounded-2xl shadow-sm transition-all duration-150 text-left">
+                    <span class="flex items-center gap-3">
+                        <span class="w-9 h-9 rounded-xl bg-red-100/80 text-smmRed flex items-center justify-center group-hover:bg-smmRed group-hover:text-white transition-colors shrink-0">
+                            <i data-lucide="clipboard-check" class="w-4 h-4"></i>
+                        </span>
+                        <span>DAFTAR HADIR</span>
+                    </span>
+                    <i data-lucide="chevron-right" class="w-4 h-4 text-smmRed/60 group-hover:translate-x-0.5 transition-transform shrink-0"></i>
+                </button>
+
+                <!-- Tombol 3: MATERI & PEDOMAN -->
+                <button type="button" onclick="openResource('materi')" class="group flex items-center justify-between w-full py-3.5 px-4 sm:px-5 bg-white hover:bg-red-50 active:scale-[0.98] text-smmRed font-extrabold text-sm sm:text-base tracking-wide rounded-2xl shadow-sm transition-all duration-150 text-left">
+                    <span class="flex items-center gap-3">
+                        <span class="w-9 h-9 rounded-xl bg-red-100/80 text-smmRed flex items-center justify-center group-hover:bg-smmRed group-hover:text-white transition-colors shrink-0">
+                            <i data-lucide="folder-down" class="w-4 h-4"></i>
+                        </span>
+                        <span>MATERI & PEDOMAN</span>
+                    </span>
+                    <i data-lucide="chevron-right" class="w-4 h-4 text-smmRed/60 group-hover:translate-x-0.5 transition-transform shrink-0"></i>
+                </button>
+
+                <!-- Tombol 4: SERTIFIKAT PESERTA -->
+                <button type="button" onclick="openResource('sertifikat')" class="group flex items-center justify-between w-full py-3.5 px-4 sm:px-5 bg-white hover:bg-red-50 active:scale-[0.98] text-smmRed font-extrabold text-sm sm:text-base tracking-wide rounded-2xl shadow-sm transition-all duration-150 text-left">
+                    <span class="flex items-center gap-3">
+                        <span class="w-9 h-9 rounded-xl bg-red-100/80 text-smmRed flex items-center justify-center group-hover:bg-smmRed group-hover:text-white transition-colors shrink-0">
+                            <i data-lucide="award" class="w-4 h-4"></i>
+                        </span>
+                        <span>SERTIFIKAT PESERTA</span>
+                    </span>
+                    <i data-lucide="chevron-right" class="w-4 h-4 text-smmRed/60 group-hover:translate-x-0.5 transition-transform shrink-0"></i>
+                </button>
+
+                <!-- Tombol 5: DOKUMENTASI (Dengan Aksen Kuning Khas Backdrop) -->
+                <button type="button" onclick="openResource('dokumentasi')" class="group flex items-center justify-between w-full py-3.5 px-4 sm:px-5 bg-white hover:bg-amber-50 active:scale-[0.98] text-smmRed font-extrabold text-sm sm:text-base tracking-wide rounded-2xl shadow-sm transition-all duration-150 text-left border-l-4 border-smmGold">
+                    <span class="flex items-center gap-3">
+                        <span class="w-9 h-9 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center group-hover:bg-smmGold group-hover:text-smmRedDark transition-colors shrink-0">
+                            <i data-lucide="camera" class="w-4 h-4"></i>
+                        </span>
+                        <span>DOKUMENTASI</span>
+                    </span>
+                    <i data-lucide="chevron-right" class="w-4 h-4 text-smmRed/60 group-hover:translate-x-0.5 transition-transform shrink-0"></i>
+                </button>
+
+            </div>
+        </main>
+
+    </div>
+
+    <!-- Notifikasi Toast untuk Tautan yang Belum Tersedia -->
+    <div id="toast-notice" role="status" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden items-center gap-2.5 bg-smmRedDark text-white text-xs sm:text-sm font-semibold px-4 py-3 rounded-2xl shadow-xl border border-smmGold/60">
+        <i data-lucide="info" class="w-4 h-4 text-smmGold shrink-0"></i>
+        <span id="toast-message">Pesan notifikasi</span>
+    </div>
+
+    <!-- Modal / Tampilan Embedded di Dalam Halaman (In-Page Viewer) -->
+    <div id="inpage-modal" role="dialog" aria-modal="true" aria-label="Penampil dokumen" class="fixed inset-0 z-50 hidden flex-col bg-slate-100">
+        <!-- Header Navigasi Modal -->
+        <div class="bg-smmRed text-white px-4 sm:px-6 py-3 flex items-center justify-between shadow-md shrink-0 border-b-2 border-smmGold">
+            <div class="flex items-center gap-3 min-w-0">
+                <button type="button" onclick="closeInPage()" class="inline-flex items-center gap-1.5 bg-white/15 hover:bg-white/25 text-white text-xs sm:text-sm font-bold px-3 py-1.5 rounded-xl transition-colors shrink-0">
+                    <i data-lucide="arrow-left" class="w-4 h-4"></i>
+                    <span>Kembali</span>
+                </button>
+                <h3 id="modal-title" class="text-sm sm:text-base font-bold truncate">Judul Dokumen</h3>
+            </div>
+            <!-- Tombol Cadangan untuk membuka tautan penuh -->
+            <a id="modal-fallback-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-smmGold hover:bg-smmAmber text-smmRedDark text-xs font-extrabold px-3 py-1.5 rounded-xl transition-colors shrink-0 ml-2">
+                <span>Buka Penuh</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
+        </div>
+
+        <!-- Area Konten Iframe -->
+        <div class="relative flex-1 w-full bg-white">
+            <!-- Indikator Loading -->
+            <div id="iframe-loader" class="absolute inset-0 flex flex-col items-center justify-center bg-slate-50 text-smmRed gap-2 z-0">
+                <div class="w-8 h-8 border-4 border-red-100 border-t-smmRed rounded-full animate-spin"></div>
+                <span class="text-xs font-semibold">Memuat halaman...</span>
+            </div>
+            <iframe id="inpage-iframe" title="Pratinjau dokumen kegiatan" src="about:blank" class="relative z-10 w-full h-full border-0" onload="hideLoader()"></iframe>
+        </div>
+    </div>
+
+    <!-- Footer Mengadaptasi Bagian Bawah Backdrop (Gelombang Kuning Kiri & Strip Biru Utama) -->
+    <footer class="relative z-10 w-full pt-3">
+        <div class="max-w-md lg:max-w-7xl mx-auto px-5 pb-3.5 flex flex-col items-center gap-2 text-center">
+            <!-- Tautan Instagram & Website Resmi -->
+            <div class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 text-xs font-bold">
+                <a href="https://www.instagram.com/dpmptsp_kotasemarang" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-white/95 hover:bg-white text-smmRed border border-red-200 px-3.5 py-1.5 rounded-full shadow-sm transition-all hover:-translate-y-0.5">
+                    <svg class="w-4 h-4 text-pink-600 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                    </svg>
+                    <span>@dpmptsp_kotasemarang</span>
+                </a>
+                <a href="https://izin.semarangkota.go.id" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-white/95 hover:bg-white text-smmRed border border-red-200 px-3.5 py-1.5 rounded-full shadow-sm transition-all hover:-translate-y-0.5">
+                    <i data-lucide="globe" class="w-3.5 h-3.5 text-smmRed"></i>
+                    <span>izin.semarangkota.go.id</span>
+                </a>
+            </div>
+            <div class="text-[11px] font-bold text-smmRed/85">
+                DPMPTSP Kota Semarang • Bidang Simonev
+            </div>
+        </div>
+
+        <!-- Strip Bawah Sesuai Backdrop: Kuning Miring di Kiri & Biru Solid di Tengah/Kanan -->
+        <div class="w-full h-3.5 bg-smmRed relative overflow-hidden flex">
+            <div class="w-24 sm:w-44 h-full bg-smmGold -skew-x-[30deg] -ml-4"></div>
+            <div class="flex-1 h-full bg-smmRed"></div>
+            <div class="w-12 sm:w-20 h-full bg-smmGold -skew-x-[30deg] -mr-4"></div>
+        </div>
+    </footer>
+
+    <script src="config.js"></script>
+    <script>
+        // Inisialisasi ikon Lucide
+        if (window.lucide) lucide.createIcons();
+        function openResource(key) {
+            const item = window.PORTAL_LINKS[key];
+            if (!item.embed && !item.url) { showNotice("Tautan " + item.title.toLowerCase() + " belum tersedia."); return; }
+            if (!item.embed) { window.open(item.url, "_blank", "noopener,noreferrer"); return; }
+            openInPage(item.title, item.embed, item.url);
+        }
+        document.addEventListener("keydown", e => { if(e.key === "Escape") closeInPage(); });
+
+        // Membuka URL langsung di dalam halaman menggunakan iframe modal
+        function openInPage(title, embedUrl, directUrl) {
+            const modal = document.getElementById('inpage-modal');
+            const modalTitle = document.getElementById('modal-title');
+            const iframe = document.getElementById('inpage-iframe');
+            const fallbackLink = document.getElementById('modal-fallback-link');
+            const loader = document.getElementById('iframe-loader');
+
+            modalTitle.textContent = title;
+            fallbackLink.href = directUrl || embedUrl;
+            loader.classList.remove('hidden');
+            iframe.src = embedUrl;
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.classList.add('overflow-hidden');
+        }
+
+        // Menutup tampilan modal dan kembali ke halaman utama
+        function closeInPage() {
+            const modal = document.getElementById('inpage-modal');
+            const iframe = document.getElementById('inpage-iframe');
+
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            iframe.src = 'about:blank';
+            document.body.classList.remove('overflow-hidden');
+        }
+
+        function hideLoader() {
+            const loader = document.getElementById('iframe-loader');
+            if (loader) loader.classList.add('hidden');
+        }
+
+        // Menampilkan pesan informasi jika tautan belum tersedia
+        let toastTimeout;
+        function showNotice(message) {
+            const toast = document.getElementById('toast-notice');
+            const toastMsg = document.getElementById('toast-message');
+            toastMsg.textContent = message;
+            toast.classList.remove('hidden');
+            toast.classList.add('flex');
+
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('hidden');
+                toast.classList.remove('flex');
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
